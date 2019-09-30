@@ -12,7 +12,9 @@ Pour étudier cette amélioration, il va falloir :
 - Organisation et répartition d’un travail de groupe
 - Étude des cinématiques du pied
 - Dimensionnement des capteurs et étude des capteurs
-- Mise en place de méthode de test.
+- Mise en place d'une simulation
+- Mise en place de méthode de test sur la simulation et en réel
+- Evaluation de la stabilité des mesures
 
 ### Résultats attendus
 - Choix d’une stratégie de fabrication
