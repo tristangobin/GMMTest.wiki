@@ -26,6 +26,7 @@ Pour étudier cette amélioration, il va falloir :
 - Article scientifique
 - Un rapport de projet (à définir avec le suiveur), un fichier Zip du workspace du projet.
 - Un fichier Power Point de soutenance
+- Un poster
 - Une liste du matériel du projet.
 
 ### Matériel et outil de développement
