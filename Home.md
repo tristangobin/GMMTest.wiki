@@ -1,1 +1,1 @@
-Welcome to the GMMTest wiki!
+https://github.com/tristangobin/GMMTest/wiki/Documentation-et-conventions
