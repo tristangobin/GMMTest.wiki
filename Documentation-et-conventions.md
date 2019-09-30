@@ -1,10 +1,14 @@
 ## Outils
+### Versionning
 * Nous utilisons l'outil de versionning github.
-* Nous utilisons visual studio community 2019 ou visual studio code comme IDE mais d'autre peuvent être utilisé.
-    * https://code.visualstudio.com/
-    * https://code.visualstudio.com/Download
+
+### IDE
+* Nous utilisons principalement visual studio community 2019 
     * https://visualstudio.microsoft.com/
     * https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=Community&rel=16
+* Il existe aussi visual studio code
+    * https://code.visualstudio.com/
+    * https://code.visualstudio.com/Download
 
 ## Conventions
 Nous utilisons le camel Case https://en.wikipedia.org/wiki/Camel_case. 
