@@ -17,7 +17,7 @@ Yed un est un outil gratuit pour éditer des graphes et uml. https://www.yworks.
 Nous utilisons le camel Case https://en.wikipedia.org/wiki/Camel_case. 
 Typiquement pour une variable : _myVariable_ et pour une propriété : _MyProperty_
 
-La documentation pour le wiki et pour le suivie de projet est écrite en Markdown
+La documentation pour le wiki et pour le suivi de projet est écrite en Markdown
 https://fr.wikipedia.org/wiki/Markdown
 
 Nous utilisons gitflow.
