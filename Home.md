@@ -1,4 +1,30 @@
-# Un titre
-## Sous titre
+## Etude du déroulé du pied et son application à un exosquelette
+### Sujet d’étude
+On propose d’étudier le déroulé du pied dans le cadre de l’ajout de cette fonctionnalité à l’exosquelette commercialisé par Wandercraft. Actuellement, 4 capteurs de force sous une plaque de métal continue participent à de déterminer l’équilibre du robot. Le fait que la plaque soit une pièce oblige à faire de la marche pied plat. Wandercrat cherche à travailler sur le déroulé de pied pour améliorer la qualité de marche de leur exosquelette. 
+Pour étudier cette amélioration il va falloir étudier :
+-	Etudier la géométrie du pied et imaginer des solutions alternatives à la plaque continue utilisée actuellement.
+-	Le positionnement des capteurs de pieds placés sous chaque pied du robot. L'objectif de ces capteurs est de déterminer le moment où le robot impacte le sol et de mesurer lorsque le pied est posé au sol, le centre de gravité de chaque pied pour en déduire ensuite la position du centre de pression du robot. 
+-	Etudier la nature de ces capteurs et proposé des types de capteurs alternatifs, pouvant s’associer à un design différent qui permettra le déroulé du pied.
 
-Du text pour ne rien dire.
+### Compétences visées
+-	Organisation et répartition d’un travail de groupe
+-	Etude des cinématiques du pied
+-	Dimensionnement des capteurs et étude des capteurs
+-	Mise en place de méthode de test.
+
+### Résultats attendus
+-	Choix d’une stratégie de fabrication
+-	Modélisation 3D, réalisation mécanique, impression 3D des éléments
+-	Tests des éléments développés
+-	Finalisation d’un démonstrateur 
+-	Réalisation d’un article scientifique
+
+### Livrable de fin de projet
+-	Un démonstrateur fonctionnel
+-	Article scientifique
+-	Un rapport de projet (à définir avec le suiveur), un fichier Zip du workspace du projet.
+-	Un fichier Power Point de soutenance
+-	Une liste du matériel du projet.
+
+### Matériel et outil de développement
+A définir avec le suiveur
