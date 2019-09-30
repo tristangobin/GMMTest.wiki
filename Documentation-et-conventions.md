@@ -10,10 +10,10 @@
 Nous utilisons le camel Case https://en.wikipedia.org/wiki/Camel_case. 
 Typiquement pour une variable : _myVariable_ et pour une propriété : _MyProperty_
 
+La documentation pour le wiki et pour le suivie de projet est écrite en Markdown
+https://fr.wikipedia.org/wiki/Markdown
+
 Nous utilisons gitflow.
 https://www.supinfo.com/articles/single/4192-utiliser-gitflow
-
-La documentation en wiki est écrite en Markdown
-https://fr.wikipedia.org/wiki/Markdown
 
 ## Références
